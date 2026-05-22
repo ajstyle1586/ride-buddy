@@ -1,0 +1,4 @@
+project_id = "cdbqdxmvowuzbevyqgdl"
+
+[functions.send-otp-email]
+verify_jwt = false
